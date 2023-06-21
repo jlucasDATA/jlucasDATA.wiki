@@ -6,7 +6,7 @@ Este projeto foi desenvolvido com o objetivo de auxiliar a direção e demais in
 
 ## ARQUITETURA DO PROJETO
 
-Ferramentas: Banco de dados relacional (Firebird), Pentaho PDI, Jupyter Notebook, Google BigQuery, Looker Studio.
+**Ferramentas:** Banco de dados relacional (Firebird), Pentaho PDI, Jupyter Notebook, Google BigQuery, Looker Studio.
 Vias gerais o projeto tem o seguinte fluxo (Nesta ordem): View, Pentaho, Jupyter Notebook, Looker Studio.
 
 ## PROCESSO
