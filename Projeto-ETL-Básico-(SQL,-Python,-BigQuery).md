@@ -1,3 +1,5 @@
 ### INTRODUÇÃO
 
-Este projeto foi desenvolvido com o intuito de ajudar a direção e demais interessados a tomar decisões mais assertivas e com maior velocidade nas tarefas diárias, este projeto/relatório trás pontos importantes para o negócio, tais como: duplicatas, faturamento, descontos, juros, pagamentos parciais, carteira de cliente, etc.
+Este projeto foi desenvolvido com o objetivo de auxiliar a direção e demais interessados a tomar decisões mais precisas e rápidas em suas atividades diárias. O relatório resultante deste projeto aborda aspectos cruciais para o negócio, tais como duplicatas, faturamento, descontos, juros, pagamentos parciais e carteira de clientes, entre outros. Com a implementação desse processo de ETL e BI, será possível obter uma visão abrangente e atualizada das informações, proporcionando uma base sólida para a tomada de decisões estratégicas.
+
+# Observações importantes: Primeiro projeto feito em ambiente de produção e em constante evolução.
