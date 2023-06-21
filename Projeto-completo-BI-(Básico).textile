@@ -12,8 +12,8 @@ Este projeto foi desenvolvido com o objetivo de auxiliar a direção e demais in
 ## PROCESSO
 Foi criado dentro do banco de dados três views: faturado, duplicata, carteira.
 **VIEW FATURADO**
-`
-SELECT
+
+`SELECT
     'FATURADO' AS tipo,
     nfi.estab AS estab,
     nfc.numerocm AS cod_cliente,
@@ -85,5 +85,4 @@ WHERE
     nfc.notaconf in (1,2,3,13,20,50,63,89,105,106,107,308,352)
     AND ima.grupo in (8,9,11,21,22,24)
     AND nfi.dtemissao >= '01-01-2000'
-    AND nfi.estab in (101, 102, 103)
-`
+    AND nfi.estab in (101, 102, 103)`
