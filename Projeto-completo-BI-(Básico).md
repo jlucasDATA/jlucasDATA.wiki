@@ -11,6 +11,7 @@ Este projeto foi desenvolvido com o objetivo de auxiliar a direção e demais in
 
 ## PROCESSO
 Foi criado dentro do banco de dados três views: faturado, duplicata, carteira.
+
 **VIEW FATURADO**
 
 
