@@ -13,12 +13,13 @@ Este projeto foi desenvolvido com o objetivo de auxiliar a direção e demais in
 Foi criado dentro do banco de dados três views: faturado, duplicata, carteira.
 
 **VIEW FATURADO**
-
+Link pastebin: https://pastebin.com/pkLaTtnF
 
 **VIEW DUPLICATA**
-
+Link pastebin: https://pastebin.com/NrkH7LCb
 
 **VIEW CARTEIRA**
+Link pastebin: https://pastebin.com/SLuBy04y
 
 
 
