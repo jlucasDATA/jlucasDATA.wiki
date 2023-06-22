@@ -14,7 +14,7 @@ Foi criado dentro do banco de dados três views: faturado, duplicata, carteira.
 
 **VIEW FATURADO**
 
-Link pastebin: https://pastebin.com/pkLaTtnF
+Link pastebin: https://pastebin.com/pkLaTtnF <b>
 Joins: 14
 
 **VIEW DUPLICATA**
